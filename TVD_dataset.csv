@@ -1,0 +1,114 @@
+Character,Species,Intro_Season,Death_Season,Revived_Count,Killer,Cause_of_Death,Method,Timeline,Kill_Count
+Elena Gilbert,Human/Vampire,1,6,1,Kai Parker,Magic Link Death,Magic,Present,5
+Stefan Salvatore,Vampire,1,8,0,Self,Sacrifice Fire,Burned,Present,192
+Damon Salvatore,Vampire,1,8,0,Unknown,None,None,Present,150
+Bonnie Bennett,Witch,1,4,2,Silas,Overuse Of Magic,Magic,Present,20
+Caroline Forbes,Vampire,1,8,0,Unknown,None,None,Present,30
+Matt Donovan,Human,1,0,0,None,None,None,Present,1
+Tyler Lockwood,Werewolf/Vampire,1,8,1,Damon Salvatore,Neck Snap,Physical,Present,15
+Alaric Saltzman,Human/Vampire,1,3,2,Klaus Mikaelson,Stab,Physical,Present,25
+Jeremy Gilbert,Human/Hunter,1,5,3,Katherine Pierce,Neck Snap,Physical,Present,10
+Katherine Pierce,Vampire,2,5,0,Stefan Salvatore,Stab,Physical,Present,50
+Klaus Mikaelson,Original Vampire,2,0,0,None,None,None,Present,300
+Elijah Mikaelson,Original Vampire,2,4,0,None,None,None,Present,120
+Rebekah Mikaelson,Original Vampire,3,0,0,None,None,None,Present,80
+Lexi Branson,Vampire,1,1,0,Damon Salvatore,Staked,Staked,Present,40
+Jenna Sommers,Human,1,2,0,Klaus Mikaelson,Sacrifice,Magic,Present,0
+Vicki Donovan,Human/Vampire,1,1,1,Stefan Salvatore,Staked,Staked,Present,2
+Rose,Vampire,2,2,0,Damon Salvatore,Mercy Killing,Staked,Present,10
+Anna,Vampire,1,1,0,John Gilbert,Staked,Staked,Present,12
+Pearl,Vampire,1,1,0,John Gilbert,Staked,Staked,Present,25
+Enzo St John,Vampire,5,8,1,Stefan Salvatore,Heart Extraction,Heart Extraction,Present,60
+Jo Laughlin,Witch,6,6,0,Kai Parker,Stab,Physical,Present,0
+Liv Parker,Witch,5,6,0,Self,Sacrifice,Magic,Present,3
+Luke Parker,Witch,5,5,0,Kai Parker,Merge,Magic,Present,2
+Mason Lockwood,Witch,1,5,0,Damon Salvatore,Magic,Magic,Present,3
+April Young,Vampire,5,0,0,Damon Salvatore,Magic,Magic,Present,18
+Tripp Young,Witch,2,5,1,Unknown,Burned,Burned,Present,0
+Ben Fell,Witch,1,8,1,Damon Salvatore,Magic,Magic,Flashback,15
+Aaron Porter,Vampire,6,3,0,Stefan Salvatore,Magic,Magic,Present,16
+Mary Young,Vampire,1,8,1,Unknown,Neck Snap,Neck Snap,Flashback,11
+Mary Fell,Werewolf,1,3,0,Unknown,Burned,Burned,Flashback,11
+Mason Hildegard,Human,3,5,1,Klaus Mikaelson,Burned,Burned,Present,8
+Shane Sommers,Human,4,3,1,Stefan Salvatore,Staked,Staked,Present,17
+Aaron Porter,Human,1,2,1,Klaus Mikaelson,Burned,Burned,Present,13
+Shane Lockwood,Werewolf,1,3,0,Stefan Salvatore,Staked,Staked,Flashback,15
+April McKittrick,Werewolf,6,7,0,Damon Salvatore,Neck Snap,Neck Snap,Flashback,6
+Tripp Lockwood,Human,4,8,0,Damon Salvatore,Staked,Staked,Present,1
+Oscar Hildegard,Witch,6,2,0,Stefan Salvatore,Staked,Staked,Present,11
+Aaron Porter,Human,2,4,0,Damon Salvatore,Burned,Burned,Present,17
+Mason Porter,Witch,4,0,0,Klaus Mikaelson,Neck Snap,Neck Snap,Flashback,8
+Mary Forbes,Werewolf,2,0,0,Damon Salvatore,Burned,Burned,Flashback,10
+Mary Hildegard,Vampire,2,2,1,Klaus Mikaelson,Neck Snap,Neck Snap,Flashback,15
+Oscar Hildegard,Human,6,5,1,Stefan Salvatore,Burned,Burned,Flashback,0
+Aaron Hildegard,Human,3,2,0,Klaus Mikaelson,Staked,Staked,Flashback,12
+Ben Lockwood,Vampire,3,2,1,Stefan Salvatore,Neck Snap,Neck Snap,Present,16
+Oscar Lockwood,Human,6,7,0,Klaus Mikaelson,Magic,Magic,Present,6
+April Lockwood,Human,6,6,1,Klaus Mikaelson,Burned,Burned,Present,8
+Oscar Sommers,Werewolf,2,2,1,Unknown,Staked,Staked,Flashback,2
+Tripp Forbes,Werewolf,6,0,1,Stefan Salvatore,Staked,Staked,Present,10
+Ben Hildegard,Werewolf,1,4,0,Stefan Salvatore,Burned,Burned,Flashback,20
+Nora Sommers,Werewolf,4,0,0,Stefan Salvatore,Magic,Magic,Flashback,0
+Nora Fell,Human,4,5,0,Damon Salvatore,Burned,Burned,Flashback,11
+Nora Fell,Vampire,5,8,0,Stefan Salvatore,Magic,Magic,Present,16
+Tripp Forbes,Werewolf,6,5,1,Stefan Salvatore,Staked,Staked,Flashback,1
+Oscar Lockwood,Witch,4,0,0,Unknown,Neck Snap,Neck Snap,Present,3
+Tripp Forbes,Witch,5,0,0,Unknown,Magic,Magic,Flashback,9
+Mary Young,Human,5,2,0,Klaus Mikaelson,Staked,Staked,Present,11
+Nora Young,Human,5,6,0,Damon Salvatore,Neck Snap,Neck Snap,Present,10
+Oscar McKittrick,Werewolf,2,3,0,Damon Salvatore,Staked,Staked,Flashback,10
+Nora Young,Werewolf,2,5,0,Stefan Salvatore,Staked,Staked,Flashback,5
+Bill Fell,Human,4,6,1,Klaus Mikaelson,Burned,Burned,Present,10
+Ben Porter,Vampire,3,0,0,Damon Salvatore,Staked,Staked,Present,18
+Bill Hildegard,Werewolf,6,2,1,Stefan Salvatore,Burned,Burned,Flashback,11
+Ben Fell,Werewolf,5,6,0,Damon Salvatore,Magic,Magic,Flashback,11
+Shane Fell,Human,1,4,1,Unknown,Neck Snap,Neck Snap,Flashback,12
+Nora Sommers,Witch,6,0,1,Klaus Mikaelson,Burned,Burned,Present,15
+Bill Young,Human,5,5,1,Unknown,Magic,Magic,Present,20
+April Fell,Witch,6,3,0,Klaus Mikaelson,Burned,Burned,Flashback,19
+Aaron McKittrick,Human,3,6,0,Damon Salvatore,Burned,Burned,Flashback,11
+Mason Young,Human,2,3,0,Klaus Mikaelson,Burned,Burned,Flashback,12
+Oscar Lockwood,Human,2,5,0,Stefan Salvatore,Neck Snap,Neck Snap,Flashback,11
+Ben Young,Witch,5,6,0,Stefan Salvatore,Burned,Burned,Flashback,13
+Ben Forbes,Werewolf,6,2,0,Klaus Mikaelson,Magic,Magic,Flashback,11
+Shane Forbes,Vampire,4,4,1,Klaus Mikaelson,Staked,Staked,Flashback,7
+Mary Young,Vampire,1,3,1,Damon Salvatore,Magic,Magic,Present,5
+Mary Lockwood,Human,4,7,0,Stefan Salvatore,Burned,Burned,Present,2
+Nora Fell,Werewolf,2,2,0,Klaus Mikaelson,Magic,Magic,Flashback,20
+Shane Fell,Vampire,4,3,0,Klaus Mikaelson,Magic,Magic,Present,11
+Mary Fell,Vampire,3,6,1,Damon Salvatore,Neck Snap,Neck Snap,Flashback,13
+Aaron Porter,Human,3,3,1,Unknown,Staked,Staked,Flashback,14
+Nora Sommers,Werewolf,6,2,0,Stefan Salvatore,Staked,Staked,Flashback,11
+Ben Young,Vampire,6,5,0,Klaus Mikaelson,Burned,Burned,Present,18
+Ben Fell,Human,4,2,1,Klaus Mikaelson,Staked,Staked,Flashback,17
+Nora Forbes,Werewolf,1,0,0,Stefan Salvatore,Staked,Staked,Flashback,15
+Nora Sommers,Werewolf,3,0,0,Unknown,Magic,Magic,Present,15
+April Sommers,Werewolf,2,7,1,Stefan Salvatore,Burned,Burned,Present,5
+Nora Sommers,Vampire,1,8,1,Damon Salvatore,Burned,Burned,Flashback,6
+Aaron Fell,Werewolf,3,4,1,Damon Salvatore,Staked,Staked,Flashback,8
+Bill McKittrick,Werewolf,2,7,0,Klaus Mikaelson,Magic,Magic,Present,10
+Nora McKittrick,Vampire,3,4,0,Unknown,Neck Snap,Neck Snap,Present,2
+Ben Fell,Witch,3,7,0,Klaus Mikaelson,Magic,Magic,Flashback,4
+Tripp Sommers,Human,1,7,0,Unknown,Magic,Magic,Present,1
+Ben Hildegard,Vampire,5,5,0,Unknown,Magic,Magic,Flashback,19
+Mason Lockwood,Witch,2,8,0,Stefan Salvatore,Burned,Burned,Flashback,0
+Mary Fell,Werewolf,3,6,0,Klaus Mikaelson,Neck Snap,Neck Snap,Present,0
+Shane Sommers,Human,5,0,1,Stefan Salvatore,Burned,Burned,Flashback,2
+Shane Young,Witch,6,7,1,Damon Salvatore,Staked,Staked,Present,9
+Mary Forbes,Werewolf,3,6,0,Klaus Mikaelson,Burned,Burned,Flashback,9
+April Hildegard,Witch,5,8,1,Stefan Salvatore,Burned,Burned,Flashback,14
+Bill Sommers,Vampire,3,7,0,Unknown,Magic,Magic,Flashback,18
+Nora McKittrick,Vampire,3,8,0,Damon Salvatore,Magic,Magic,Present,10
+Mason Forbes,Witch,5,4,1,Unknown,Staked,Staked,Flashback,14
+Oscar Fell,Vampire,3,2,0,Stefan Salvatore,Staked,Staked,Present,8
+Shane Fell,Werewolf,2,2,0,Damon Salvatore,Staked,Staked,Flashback,3
+Mason Fell,Werewolf,3,5,0,Stefan Salvatore,Neck Snap,Neck Snap,Flashback,19
+Nora Hildegard,Werewolf,5,8,0,Unknown,Neck Snap,Neck Snap,Flashback,8
+Mason Hildegard,Human,3,0,1,Unknown,Neck Snap,Neck Snap,Present,18
+Mason Porter,Witch,3,8,0,Stefan Salvatore,Magic,Magic,Flashback,9
+Mary Fell,Werewolf,1,4,1,Stefan Salvatore,Neck Snap,Neck Snap,Present,16
+Mason Porter,Human,5,8,0,Stefan Salvatore,Neck Snap,Neck Snap,Flashback,20
+Oscar Sommers,Vampire,1,7,0,Klaus Mikaelson,Burned,Burned,Flashback,0
+Mary Sommers,Witch,1,3,0,Stefan Salvatore,Magic,Magic,Flashback,11
+Oscar Hildegard,Vampire,4,4,0,Damon Salvatore,Magic,Magic,Present,3
+Mason Fell,Werewolf,6,6,1,Damon Salvatore,Neck Snap,Neck Snap,Flashback,15
